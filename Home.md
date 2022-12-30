@@ -1,0 +1,53 @@
+Welcome to the yoyoyojoe.github.io wiki!
+
+# Joey Ma's Personal Website
+
+This website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
+
+The development code was stored in a separate repository `clever-subterfuge` initially to test out Docusaurus as a separate project. After considering its pros and cons, I'll continue to use it to build my personal website until further notice!
+
+This replaces the README.md that you'd typically see.
+
+### Installation
+
+```bash
+$ npm install
+```
+
+### Local Development
+
+```bash
+$ npm start
+```
+
+or 
+
+```bash
+npm run start
+```
+
+This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+
+### Build
+
+```bash
+$ npm run build
+```
+
+This command generates static content into the `build` directory and can be served using any static contents hosting service.
+
+### Deployment
+
+Using SSH:
+
+```bash
+$ USE_SSH=true npm run deploy
+```
+
+Not using SSH:
+
+```bash
+$ GIT_USER=<Your GitHub username> npm run deploy
+```
+
+If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
