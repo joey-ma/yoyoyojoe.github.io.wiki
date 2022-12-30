@@ -1,12 +1,11 @@
 Welcome to the yoyoyojoe.github.io wiki!
 
-This replaces the README.md that you'd typically see.
-
-# Joey Ma's Personal Website
+# yoyoyojoe.github.io
 
 This website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
 
-The development code was stored in a separate repository `clever-subterfuge` initially to test out Docusaurus as a separate project. After considering its pros and cons, I will continue to use it to build my personal website for the time being.
+The development code is stored in a separate repository `clever-subterfuge`. Initially I wanted to test out Docusaurus as a separate project, but after learning a bit more about it, I will continue to use it to build my personal website for the time being.
+You can learn more about its pros and cons [here](https://docusaurus.io/docs#features).
 
 ### Installation
 
